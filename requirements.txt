@@ -1,0 +1,7 @@
+numpy>=1.24
+matplotlib>=3.7
+# Test suite:
+pytest>=7
+# Optional: only used as a fallback reader for floating-point WAV files
+# that the stdlib `wave` module cannot parse. The toolkit works without it.
+# scipy>=1.10
