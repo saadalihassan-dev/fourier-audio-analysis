@@ -125,8 +125,7 @@ improvement alone. Real hum also has 120/180 Hz harmonics and slight
 | Synthetic example | `fourier_audio/signals.py` | Seeded tones + hum + noise with known ground truth |
 
 resolution, spectral leakage and windowing, why top-k reconstruction is
-optimal, what SNR in dB means — and ends with interview questions and
-model answers.
+optimal, and what SNR in dB means.
 
 ## Project layout
 
