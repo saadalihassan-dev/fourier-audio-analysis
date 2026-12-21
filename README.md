@@ -7,7 +7,6 @@ hum with a frequency-domain notch filter.
 
 Built as a companion to a Fourier analysis course (MAT 381): every core
 operation is implemented with NumPy's FFT and explained in
-[LEARN.md](LEARN.md), including the math behind the measurements.
 
 ## What it does
 
@@ -112,7 +111,6 @@ SNR against your original. The hum is artificial and known; the signal
 is real. A large improvement is expected — a notch removes a pure tone
 almost completely — so quote before/after SNR with the method, not the
 improvement alone. Real hum also has 120/180 Hz harmonics and slight
-drift that a single notch misses; LEARN.md discusses the limits.
 
 ## How it works
 
@@ -126,7 +124,6 @@ drift that a single notch misses; LEARN.md discusses the limits.
 | WAV I/O | `fourier_audio/io.py` | Stdlib `wave` module (PCM), SciPy fallback for float WAVs |
 | Synthetic example | `fourier_audio/signals.py` | Seeded tones + hum + noise with known ground truth |
 
-[LEARN.md](LEARN.md) walks through the concepts — DFT vs FFT, frequency
 resolution, spectral leakage and windowing, why top-k reconstruction is
 optimal, what SNR in dB means — and ends with interview questions and
 model answers.
@@ -138,7 +135,6 @@ fourier_audio/     core library (io, signals, analysis, denoise)
 scripts/           command-line entry points (analyse, denoise, make_example_data)
 examples/          bundled synthetic example WAV + plots (regenerate with scripts/make_example_data.py)
 tests/             pytest suite (21 tests, all against synthetic ground truth)
-LEARN.md           concepts walkthrough + interview Q&A
 ```
 
 ## Tests
